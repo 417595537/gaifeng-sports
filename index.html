@@ -1,2 +1,67 @@
 <!DOCTYPE html>
-<!-- GAIFENG SPORTS website -->
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="盖峰体育｜为探索而生。专业户外装备与运动生活方式。" />
+<title>盖峰体育 GAIFENG SPORTS｜为探索而生</title>
+<style>
+:root{--navy:#092b58;--orange:#f36b21;--ink:#101820;--muted:#68727d;--paper:#f4f5f3;--white:#fff;--line:rgba(16,24,32,.13);--max:1440px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,"PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--white)}a{color:inherit;text-decoration:none}button{font:inherit}.topline{height:4px;background:linear-gradient(90deg,var(--navy) 0 76%,var(--orange) 76%)}
+.header{height:82px;display:flex;align-items:center;justify-content:space-between;padding:0 5.5vw;background:#fff;position:sticky;top:0;z-index:20;border-bottom:1px solid rgba(0,0,0,.06)}.brand{display:flex;align-items:center;width:220px;flex:0 0 auto}.brand img{width:100%;height:auto;display:block;object-fit:contain}.nav{display:flex;gap:36px;align-items:center;font-size:13px;font-weight:700;letter-spacing:1.5px}.nav a{position:relative;padding:12px 0}.nav a:after{content:"";position:absolute;left:0;bottom:4px;width:0;height:2px;background:var(--orange);transition:.25s}.nav a:hover:after{width:100%}.header-actions{display:flex;gap:20px;align-items:center;font-size:12px;letter-spacing:1px}.menu-toggle{display:none;border:0;background:none;font-size:24px;color:var(--navy)}
+.hero{min-height:660px;height:min(760px,calc(100vh - 86px));position:relative;color:#fff;display:flex;align-items:flex-end;overflow:hidden;background:#1d3347}.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(4,19,37,.72),rgba(4,19,37,.18) 65%),linear-gradient(0deg,rgba(4,15,28,.55),transparent 52%),url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=2200&q=88') center 48%/cover;transform:scale(1.01)}.hero-content{position:relative;z-index:1;padding:0 10vw 94px;max-width:1050px}.eyebrow{font-size:11px;letter-spacing:4px;font-weight:700;color:#ff9a5d;text-transform:uppercase;margin-bottom:22px}.hero h1{font-size:clamp(48px,7vw,94px);line-height:1.02;letter-spacing:3px;margin:0 0 22px;font-weight:900}.hero p{font-size:16px;line-height:1.9;letter-spacing:2px;color:rgba(255,255,255,.88);margin:0 0 34px}.cta{display:inline-flex;align-items:center;gap:28px;padding:17px 23px;background:var(--orange);color:#fff;font-size:12px;letter-spacing:2px;font-weight:800;transition:.25s}.cta:hover{background:#d95512;gap:38px}.hero-index{position:absolute;right:5.5vw;bottom:55px;font-size:11px;letter-spacing:3px;color:rgba(255,255,255,.8)}.hero-index b{font-size:24px;color:#fff}
+.section{padding:112px 8vw}.section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:42px}.kicker{font-size:10px;letter-spacing:3px;color:var(--orange);font-weight:800;margin-bottom:15px}.section h2{font-size:clamp(32px,4vw,52px);line-height:1.1;letter-spacing:1px;margin:0;color:var(--navy)}.section-intro{max-width:390px;color:var(--muted);font-size:13px;line-height:1.9;margin:0}.text-link{font-size:11px;font-weight:800;letter-spacing:2px;border-bottom:1px solid var(--orange);padding-bottom:8px;white-space:nowrap}
+.category-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.category{height:390px;position:relative;overflow:hidden;background:#d7dce0;color:#fff}.category img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .7s}.category:hover img{transform:scale(1.06)}.category:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.68))}.category-label{position:absolute;z-index:1;left:25px;bottom:26px}.category-label small{font-size:10px;letter-spacing:3px;color:#ffad7d}.category-label h3{font-size:25px;letter-spacing:2px;margin:9px 0 0}
+.feature{background:var(--paper);display:grid;grid-template-columns:1fr 1fr;min-height:550px}.feature-image{min-height:500px;background:url('https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&fit=crop&w=1400&q=85') center/cover}.feature-copy{padding:9%;display:flex;flex-direction:column;justify-content:center}.feature-copy h2{font-size:clamp(34px,4vw,56px);line-height:1.13;color:var(--navy);margin:0 0 22px}.feature-copy p{font-size:14px;line-height:2;color:var(--muted);max-width:460px;margin:0 0 32px}.outline-link{display:inline-flex;align-items:center;gap:24px;width:max-content;border:1px solid var(--navy);padding:15px 20px;font-size:11px;font-weight:800;letter-spacing:2px;color:var(--navy);transition:.2s}.outline-link:hover{background:var(--navy);color:#fff}
+.products{padding-top:110px;padding-bottom:120px}.product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.product-card{background:#f2f3f2;min-height:430px;position:relative;overflow:hidden}.product-card img{width:100%;height:430px;object-fit:cover;display:block;transition:transform .6s}.product-card:hover img{transform:scale(1.04)}.product-overlay{position:absolute;inset:auto 0 0;padding:28px;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.65))}.product-overlay span{font-size:10px;letter-spacing:2px;color:#ffad7d}.product-overlay h3{font-size:25px;margin:9px 0 0;letter-spacing:1px}
+.manifesto{background:var(--navy);color:#fff;padding:105px 8vw;text-align:center;position:relative;overflow:hidden}.manifesto:before,.manifesto:after{content:"";position:absolute;width:300px;height:300px;border:1px solid rgba(255,255,255,.1);border-radius:50%;top:-170px;left:-100px}.manifesto:after{left:auto;top:auto;right:-120px;bottom:-200px;width:420px;height:420px}.manifesto .kicker{color:#ff9a5d}.manifesto h2{color:#fff;font-size:clamp(32px,5vw,62px);margin:0 0 22px;letter-spacing:4px}.manifesto p{color:rgba(255,255,255,.72);font-size:14px;line-height:2;letter-spacing:1px;max-width:650px;margin:0 auto 30px}
+.footer{background:#071d39;color:#fff;padding:65px 8vw 28px}.footer-top{display:flex;justify-content:space-between;gap:40px;padding-bottom:50px;border-bottom:1px solid rgba(255,255,255,.16)}.footer-logo{width:210px;height:auto;object-fit:contain;background:#fff;padding:7px 10px;border-radius:2px;align-self:flex-start}.footer-cols{display:flex;gap:75px}.footer-col h4{font-size:11px;letter-spacing:2px;margin:0 0 20px}.footer-col a,.footer-col p{display:block;color:rgba(255,255,255,.58);font-size:12px;margin:12px 0}.footer-bottom{display:flex;justify-content:space-between;gap:20px;padding-top:24px;color:rgba(255,255,255,.42);font-size:10px;letter-spacing:1px}.placeholder{opacity:.72}
+@media(max-width:900px){.header{height:70px;padding:0 5vw}.brand{width:175px}.nav{gap:18px;font-size:11px}.header-actions{display:none}.category-grid{grid-template-columns:repeat(2,1fr)}.category{height:330px}.section{padding:82px 6vw}.feature{min-height:0}.feature-image{min-height:430px}.footer-cols{gap:35px}}
+@media(max-width:640px){.header{height:66px}.brand{width:150px}.menu-toggle{display:block}.nav{display:none;position:absolute;top:66px;left:0;right:0;background:#fff;padding:18px 6vw 28px;flex-direction:column;align-items:flex-start;gap:8px;border-bottom:1px solid var(--line)}.nav.open{display:flex}.hero{height:680px;min-height:590px}.hero:before{background:linear-gradient(90deg,rgba(4,19,37,.55),rgba(4,19,37,.1)),linear-gradient(0deg,rgba(4,15,28,.7),transparent 70%),url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200&q=85') 56% center/cover}.hero-content{padding:0 7vw 85px}.hero h1{font-size:52px}.hero p{font-size:13px}.hero-index{right:7vw;bottom:28px}.section-head{display:block}.section-intro{margin-top:20px}.category-grid{gap:9px}.category{height:260px}.category-label{left:15px;bottom:18px}.category-label h3{font-size:19px}.feature{grid-template-columns:1fr}.feature-image{min-height:330px}.feature-copy{padding:60px 7vw}.product-grid{grid-template-columns:1fr;gap:12px}.product-card,.product-card img{height:360px;min-height:360px}.manifesto{padding:80px 7vw}.footer-top{display:block}.footer-logo{margin-bottom:40px}.footer-cols{display:grid;grid-template-columns:1fr 1fr;gap:24px}.footer-bottom{display:block;line-height:2.2}.footer-bottom span{display:block}}
+</style>
+</head>
+<body>
+<div class="topline"></div>
+<header class="header">
+  <a class="brand" href="#home" aria-label="盖峰体育首页"><img src="assets/logo.webp" alt="盖峰体育标志"></a>
+  <button class="menu-toggle" aria-label="打开导航" onclick="document.querySelector('.nav').classList.toggle('open')">☰</button>
+  <nav class="nav" aria-label="主导航">
+    <a href="#home">首页</a><a href="#collections">产品系列</a><a href="#story">品牌故事</a><a href="#outdoor">户外探索</a><a href="#contact">联系我们</a>
+  </nav>
+  <div class="header-actions"><a href="#collections">探索产品　↗</a><span>CN / EN</span></div>
+</header>
+<main>
+<section class="hero" id="home">
+  <div class="hero-content"><div class="eyebrow">GAIFENG SPORTS · OUTDOOR EQUIPMENT</div><h1>为探索<br>而生。</h1><p>走向山野，突破边界。<br>以专业装备，陪伴每一次真实的户外探索。</p><a class="cta" href="#collections">探索盖峰系列 <span>→</span></a></div>
+  <div class="hero-index"><b>01</b>　/　04　　SCROLL TO EXPLORE</div>
+</section>
+<section class="section" id="collections">
+  <div class="section-head"><div><div class="kicker">FIND YOUR TERRAIN</div><h2>探索产品系列</h2></div><p class="section-intro">从山地徒步到日常户外，从专业防护到轻量出行。选择适合你的装备，开启下一段旅程。</p></div>
+  <div class="category-grid">
+    <a class="category" href="#products"><img src="https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&fit=crop&w=900&q=85" alt="山地徒步"><div class="category-label"><small>01 / TREKKING</small><h3>徒步登山</h3></div></a>
+    <a class="category" href="#products"><img src="https://images.unsplash.com/photo-1522163182402-834f871fd851?auto=format&fit=crop&w=900&q=85" alt="攀岩运动"><div class="category-label"><small>02 / CLIMBING</small><h3>攀岩运动</h3></div></a>
+    <a class="category" href="#products"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=85" alt="露营探索"><div class="category-label"><small>03 / CAMPING</small><h3>露营探索</h3></div></a>
+    <a class="category" href="#products"><img src="https://images.unsplash.com/photo-1472396961693-142e6e269027?auto=format&fit=crop&w=900&q=85" alt="户外生活"><div class="category-label"><small>04 / OUTDOOR LIFE</small><h3>户外生活</h3></div></a>
+  </div>
+</section>
+<section class="feature" id="story"><div class="feature-image" role="img" aria-label="山野徒步探索"></div><div class="feature-copy"><div class="kicker">THE GAIFENG SPIRIT</div><h2>每一步，<br>都向着更远的地方。</h2><p>盖峰体育专注户外运动与探索生活方式。我们相信，装备不止于功能，更是人与自然之间的可靠连接。以热爱为起点，以专业为标准，让每一次出发都更有底气。</p><a class="outline-link" href="#contact">了解盖峰体育 <span>→</span></a></div></section>
+<section class="section products" id="products"><div class="section-head"><div><div class="kicker">GEAR FOR THE JOURNEY</div><h2>为每一种探索准备</h2></div><p class="section-intro">精选装备展示区域。具体产品名称、参数、价格及购买入口可在后续阶段补充。</p></div>
+  <div class="product-grid">
+    <a class="product-card" href="#contact"><img src="https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=1000&q=85" alt="户外服装装备"><div class="product-overlay"><span>APPAREL / 服装</span><h3>户外服装系列</h3></div></a>
+    <a class="product-card" href="#contact"><img src="https://images.unsplash.com/photo-1501555088652-02105dfbb682?auto=format&fit=crop&w=1000&q=85" alt="户外背包装备"><div class="product-overlay"><span>PACKS / 背负</span><h3>背包与收纳系列</h3></div></a>
+    <a class="product-card" href="#contact"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1000&q=85" alt="山地装备"><div class="product-overlay"><span>ACCESSORIES / 配件</span><h3>专业户外配件</h3></div></a>
+  </div>
+</section>
+<section class="manifesto" id="outdoor"><div class="kicker">BEYOND THE SUMMIT</div><h2>山野无界 · 探索不止</h2><p>真正的探索，不只是抵达某个目的地。它是每一次出发的勇气，是面对未知的从容，也是与自然建立连接的过程。</p><a class="cta" href="#contact">一起走向户外 <span>→</span></a></section>
+</main>
+<footer class="footer" id="contact"><div class="footer-top"><img class="footer-logo" src="assets/logo.webp" alt="盖峰体育"><div class="footer-cols">
+  <div class="footer-col"><h4>探索盖峰</h4><a href="#story">品牌故事</a><a href="#collections">产品系列</a><a href="#outdoor">户外探索</a></div>
+  <div class="footer-col"><h4>客户服务</h4><a href="#contact">联系我们</a><a href="#contact">售后与支持</a><a href="#contact">常见问题</a></div>
+  <div class="footer-col"><h4>联系信息</h4><p class="placeholder">公司地址（待补充）</p><p class="placeholder">联系电话（待补充）</p><p class="placeholder">商务邮箱（待补充）</p></div>
+</div></div><div class="footer-bottom"><span>© 2026 盖峰体育 GAIFENG SPORTS. ALL RIGHTS RESERVED.</span><span>品牌介绍、产品信息及联系方式将在后续更新。</span></div></footer>
+<script>
+// Mobile navigation: close after selecting a section.
+document.querySelectorAll('.nav a').forEach(link=>link.addEventListener('click',()=>document.querySelector('.nav').classList.remove('open')));
+</script>
+</body>
+</html>
